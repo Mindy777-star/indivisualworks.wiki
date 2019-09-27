@@ -1,0 +1,1 @@
+[arigato.zip](https://github.com/Mindy777-star/indivisualworks/files/3660604/arigato.zip)
